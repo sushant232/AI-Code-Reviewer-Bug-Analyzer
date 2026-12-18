@@ -1,0 +1,14 @@
+# AI Code Reviewer
+# Multi-agent code review tool with universal AI provider support
+
+# Core
+click>=8.0.0
+rich>=10.0.0
+httpx>=0.24.0
+
+# AI Providers (install what you need)
+openai>=1.0.0
+
+# Dev
+pytest>=7.0.0
+bandit>=1.7.0
